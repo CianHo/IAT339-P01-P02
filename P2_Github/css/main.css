@@ -64,7 +64,7 @@ section {
 p {
   margin-top: 0;
   /* from lecture */
-  min-width: 75%;
+  max-width: 75%;
   font-size: large;
   /* highlighted to show width */
 }
@@ -436,7 +436,7 @@ footer {
 .checkout-container {
   display: flex;
   flex-direction: column;
-  margin-top: 2em;
+  margin: 2em 1rem 0 1rem;
 }
 
 @media only screen and (max-width: 1399px) {
@@ -449,7 +449,6 @@ footer {
   display: flex;
   flex-direction: column;
   margin-right: 0;
-  min-width: fit-content;
 }
 
 .sidebar-container {
@@ -627,16 +626,35 @@ a {
 
 #cart-info {
   display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+#product-list {
+  display: flex;
+  flex-direction: column;
+  border-style: solid;
+  border-radius: 0.5rem;
+  border-color: rgb(85, 229, 109);
+  min-width: min-content;
 }
 
 /* Read about the text-align property from here: https://www.w3schools.com/cssref/pr_text_text-align.php  */
 #product-list p {
   text-align: center;
-  max-width: 45%;
 }
 
 .product-listing {
   display: flex;
+  flex-direction: row;
+}
+
+.top-listing {
+  display: flex;
+  flex-direction: row;
+  border-style: solid;
+  border-width: 0 0 medium 0;
+  border-color: rgb(85, 229, 109);
 }
 
 #checkout-total {
@@ -664,12 +682,9 @@ a {
 .product-name,
 .product-unit,
 .product-price {
-  border-style: solid;
-  border-top: 0;
   margin: 0;
   font-family: gidole;
-  flex: 1;
-  border-color: rgb(85, 229, 109);
+  flex: 1 1 33%;
 }
 
 .product-name {
@@ -679,37 +694,39 @@ a {
 }
 
 .product-name-img {
-  max-width: 25%;
+  width: 10rem;
+  height: 12rem;
 }
 
 .product-name-label {
   font-family: "gidole", "montserrat", "Times New Roman", Times, sans-serif;
   font-size: large;
-  padding-right: 2.5rem;
+  max-width: 2.48rem;
+  padding-right: 35%;
 }
 
 .product-unit {
-  border-left: 0;
-  border-right: 0;
+  border-style: solid;
+  border-color: rgb(85, 229, 109);
+  border-width: 0 medium 0 medium;
+}
+
+.product-listing p {
+  padding-top: 5rem;
 }
 
 .cart-label {
   border-style: solid;
+  border-width: 0 0 medium 0;
   margin: 0;
   border-color: rgb(85, 229, 109);
+  flex: 1 1 33%;
+  min-width: 14.5em;
 }
 
 .middle-box {
-  border-left: 0;
-  border-right: 0;
-}
-
-.left-box {
-  border-top-left-radius: 0.5rem;
-}
-
-.right-box {
-  border-top-right-radius: 0.5rem;
+  border-left-width: medium;
+  border-right-width: medium;
 }
 
 #payment-form {
